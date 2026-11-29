@@ -1,0 +1,12 @@
+{
+  "name": "media-downloader",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Fast local video downloader for YouTube, Instagram Reels, and X/Twitter",
+  "scripts": {
+    "start": "node server.mjs",
+    "check": "node check-env.mjs",
+    "test": "node test.mjs"
+  },
+  "dependencies": {}
+}
